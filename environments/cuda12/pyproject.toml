@@ -2,7 +2,7 @@
 name = "apple-cuda12"
 version = "0.0.0"
 description = "Separate Linux x86-64 CUDA 12 environment for Apple experiments and V100 validation"
-requires-python = ">=3.14,<3.15"
+requires-python = ">=3.15,<3.16"
 dependencies = [
   "liblaf-apple[cuda12]",
   "liblaf-melon==1.5.0",
